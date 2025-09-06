@@ -1,0 +1,20 @@
+Steps to create a Google Cloud account:
+
+1. Go to https://cloud.google.com and click “Get started for free” (or “Try Free”).
+
+2. Sign in with your Google account. If you don’t have one, create a new Gmail account.
+
+3. Accept the Google Cloud terms of service and privacy policy.
+
+4. Enter your account information:
+   - Country (select your country)
+   - Tax information (Individual or Business)
+   - Address (fill in billing address details)
+
+5. Add a payment method: credit/debit card or UPI (in India). Google won’t charge you, except for a small refundable verification amount.
+
+6. Activate your free trial. You’ll get $300 free credits (valid for 90 days).
+
+7. Access the Google Cloud Console at https://console.cloud.google.com to start creating projects and using services.
+
+Done! Your Google Cloud account is ready.
